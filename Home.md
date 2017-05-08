@@ -1,4 +1,5 @@
 Welcome to the kak-clickhouse wiki!
+----
 Docs
 * EN
-* RU
+* [RU](https://github.com/sanchezzzhak/kak-clickhouse/wiki/Docs-Ru)
